@@ -1,10 +1,13 @@
-MySQL Assignment 3
-About the Project
+# MySQL Assignment 3
+
+## About the Project
 This repository contains my MySQL assignment and SQL queries.
 
-Tools Used
-MySQL
-File
-Assignment(2).sql
-Author
+## Tools Used
+- MySQL
+
+## File
+- Assignment(3).sql
+
+## Author
 Mohamed Tamer
